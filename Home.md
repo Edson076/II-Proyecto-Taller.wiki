@@ -19,6 +19,34 @@ Esto mismo aplica para el segundo `if` en caso de que se presione la tecla `K_RI
 
 ## **_Resultados:_**
 ### Menu Principal:
+![](https://github.com/EEAA01/II-Proyecto-Taller/blob/main/Imagenes/Main_Menu_Res.PNG)
+
+En esta imagen se puede observar el menú principal al inicio del juego, como se observa, hay secciones de "About", "How to play", "Highscore" y "Start" y en la esquina inferior izquierda se puede observar el nivel, para poner navegar en el menú se utilizan las teclas de navegacion, especificamente la de arriba y abajo, y para poder seleccionar el nivel se utilizan las teclas de dereche e izquierda. Y para poder accerder a una de las opciones se utiliza la tecla de espacio.
+
+### Tabla de Puntajes:
+![](https://github.com/EEAA01/II-Proyecto-Taller/blob/main/Imagenes/puntajes_result.PNG)
+
+Como el titulo lo dice, aqui se pueden observar los mejores puntajes del juego. Para regresar al menú principal basta con tocar alguna tecla.
+
+### Ingresar nombre:
+![](https://github.com/EEAA01/II-Proyecto-Taller/blob/main/Imagenes/name_result.PNG)
+
+Tras seleccionar la opción "Start" se muestra la imagen anterior, la cual es para que el usuario ingrese su nombre de jugardor, tras escribirlo procede a dar "Enter" y así poder iniciar el juego.
+
+### Niveles:
+![](https://github.com/EEAA01/II-Proyecto-Taller/blob/main/Imagenes/level_1.PNG)
+
+La imagen anterior corresponde a la pantalla de juego, donde se puede observar el tiempo de juego, el nombre, puntaje, nivel y vidas; así como el juegador y los asteroides.
+
+### Pantalla de nivel ganado:
+![](https://github.com/EEAA01/II-Proyecto-Taller/blob/main/Imagenes/passlevel.PNG)
+
+Tras haber transcurrido un minuto de juego y aun tener vidas se le despliega una pantalla donde dice que aprobó el nivel y la cantidad de puntos obtenidos en dicho nivel. Para poder continuar con el nivel siguiente, se procede a tocar alguna tecla.
+
+### Pantalla Game Over:
+![](https://github.com/EEAA01/II-Proyecto-Taller/blob/main/Imagenes/game_over.PNG)
+
+En caso de que en un nivel se hayan perdido todas la vidas al jugador se le deplegará una pantalla de Game Over, y tras "apretar" alguna tecla devolverá al jugador al menú principal, y en caso de haber obtenido uno de los mejor puntajes aparecerá en la tabla de mejores puntuaciones.
 
 
 
