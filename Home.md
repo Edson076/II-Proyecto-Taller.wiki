@@ -8,7 +8,7 @@ Para el movimiento de los proyectiles se toman valores para el eje "x" y para el
 
 El primer `if` lo que hace es poder conocer si el proyectil se encuentra en el extremo izquierdo de la ventana, de ser así lo que hará será sumarle a la posicion del eje "x" la velocidad de dicho eje, lo cual permite que el objeto se mueva hacia la derecha, en caso contrario, `elif` lo que hara será multiplicar la velocidad por -1 para que el valor númerico se mantenga, pero que el sentido de movimiento sea el opuesto. Esta misma lógica se aplica en el siguiente `if` y `elif`
 
-## Movimiento del jugador:
+### Movimiento del jugador:
 ![](https://github.com/EEAA01/II-Proyecto-Taller/blob/main/Imagenes/player%20move.PNG)
 
 Para el movimiento del jugador se utiliza un ciclo `for` para que pueda dar seguimiento a todos los eventos que ocurran durante el juego. Por lo tanto, se utiliza un `pygame.key.get_pressed()` para poder mapear las teclas que están siendo presionados.
@@ -18,6 +18,8 @@ Las teclas de direcciones son con las que el jugador se mueve, por ello si se pr
 Esto mismo aplica para el segundo `if` en caso de que se presione la tecla `K_RIGHT`, con ciertos cambios claramente. Sin embargo la lógica es la misma, mientras el jugador no sobre pase los limites se moverá hacia la dirección de la tecla presionada.
 
 ## **_Resultados:_**
+### Menu Principal:
+
 
 
 
